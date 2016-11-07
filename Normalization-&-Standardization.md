@@ -15,7 +15,7 @@ function zscores = mynormalize(D)
 	means         = mean(D);
 	% Replicate standard deviations vector into matrix so that we can pointwise multiply against D
 	sdsr          = repmat(sds, [size(D,1), 1]);
-	% Replicate means vector into matrix so that we can pointwise multiply subtract from D
+	% Replicate means vector into matrix so that we can pointwise subtract from D
 	meansr        = repmat(means, [size(D,1), 1]);
 	% Shift and scale D to produce return value
 	zscores       = (D - meansr) ./ sdsr;
