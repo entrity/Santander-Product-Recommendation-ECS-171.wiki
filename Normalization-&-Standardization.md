@@ -1,6 +1,6 @@
 ## Normalize and Standardize data
 
-I wrote this in MATLAB:
+I wrote this in MATLAB. It can be used to normalize training data, but I believe that the testing data should be normalized on the same mean and standard deviation that the training data produce, i.e. not on the testing data' means and stdev.
 
 ```
 % Replace the data with zscores for the data so that no one column 
