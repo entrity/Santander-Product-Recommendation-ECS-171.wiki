@@ -1,0 +1,9 @@
+## Regularization
+
+### PCA
+
+### Early Stopping
+
+From AML book:
+
+> Early stopping is related to weight decay.... You initialize w0 near zero; if you stop early at wt*, you have stopped at weights closer to w0, i.e. smaller weights. Early stopping indirectly achieves smaller weights, which is what weight decay directly achieves. To determine when to stop training, use a validation set to monitor the validation error at iteration t as you minimize the training-set error. Report the weights wt* that have minimum validation error when you are done training.
