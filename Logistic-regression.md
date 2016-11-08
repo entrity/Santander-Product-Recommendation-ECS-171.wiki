@@ -2,6 +2,8 @@
 
 ### PCA
 
+### Ridge Regression (or Lasso or Elastic Net)
+
 ### Early Stopping
 
 From AML book:
