@@ -9,7 +9,11 @@
 
 ## Subgroups
 
-- [[Clustering]]
+- ~~[[Clustering]]~~
+- [[Logistic regression]]
+- [[Xboost]]
+- [[Artificial Neural Net]]
+- [[SVM]]
 
 ## Shared ideas
 
