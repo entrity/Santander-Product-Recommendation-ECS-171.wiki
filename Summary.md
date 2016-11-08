@@ -1,3 +1,4 @@
+```
 summary(train)
       fecha_dato         ncodpers       ind_empleado pais_residencia    sexo             age         
  2016-05-28: 931453   Min.   :  15889    :   27734   ES     :13553710    :  27804    23    : 779884  
@@ -94,3 +95,4 @@ summary(train)
             "integer"             "integer"             "integer"             "integer"             "integer" 
       ind_nomina_ult1     ind_nom_pens_ult1       ind_recibo_ult1 
             "integer"             "integer"             "integer"
+```
