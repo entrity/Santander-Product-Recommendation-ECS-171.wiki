@@ -1,3 +1,22 @@
+## Quick Start
+
+
+**Bash**
+
+```
+git checkout logistic-regression
+R
+```
+
+**R**
+
+```
+load("splitting/Step2.RData")
+# Use variables "testSet" and "trainingSet"
+```
+
+## Intro
+
 I have finished splitting the data into testing and training sets. (If you want a different ratio of testing to training data, it is easy to accomplish. Read on.)
 
 Please check out the `logistic-regression` branch from the git repository: `git checkout logistic-regression`
