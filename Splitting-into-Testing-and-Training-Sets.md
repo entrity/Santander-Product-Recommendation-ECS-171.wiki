@@ -11,7 +11,7 @@ git checkout logistic-regression
 
 ```
 load("splitting/Step2.RData")
-# Use variables "testSet" and "trainingSet"
+# Use variables "testSet" and "trainingSet". These are vectors containing customer ids (ncodpers).
 ```
 
 ## Intro
