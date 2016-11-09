@@ -1,14 +1,13 @@
 ## Quick Start
 
 
-**Bash**
+**Step 1: Bash**
 
 ```
 git checkout logistic-regression
-R
 ```
 
-**R**
+**Step 2: R**
 
 ```
 load("splitting/Step2.RData")
