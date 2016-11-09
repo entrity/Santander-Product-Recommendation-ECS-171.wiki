@@ -17,5 +17,6 @@
 
 ## Shared ideas
 
+- [[Splitting into Testing and Training Sets]]
 - [[Normalization & Standardization]]
 - [[Features]]
