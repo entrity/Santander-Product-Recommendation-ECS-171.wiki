@@ -4,6 +4,7 @@
 **Step 1: Bash**
 
 ```
+git fetch
 git checkout logistic-regression
 ```
 
