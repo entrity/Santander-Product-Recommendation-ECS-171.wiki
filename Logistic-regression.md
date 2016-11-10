@@ -26,6 +26,13 @@ e-Chap 7:35
 Ein = (wTx - y) + lambda/N sum( w(ij)/(1+w(ij)) )
 ```
 
+#### Weight decay
+
+```
+Ein = (wTx - y) + lambda/N sum( w(ij)^2 )
+```
+
+
 ### Early Stopping
 
 From AML book:
