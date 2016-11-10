@@ -1,3 +1,12 @@
+## Process
+
+1. `splitting/step1.r`
+1. `splitting/step2.r`
+1. Remove blanks
+  1. `etl/inspect_blanks.r`
+  1. 1D = d[-blanks.ind_empleado,]`
+1. `etl/categories_to_binaries.r`
+
 ## Gradient Descent
 
 ### Variable learning rate
