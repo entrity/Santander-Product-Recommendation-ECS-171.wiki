@@ -18,6 +18,14 @@ e-Chap 7:35
 
 ### Ridge Regression (or Lasso or Elastic Net)
 
+### Augmented Errors
+
+#### Weight elimination
+
+```
+Ein = (wTx - y) + lambda/N sum( w(ij)/(1+w(ij)) )
+```
+
 ### Early Stopping
 
 From AML book:
