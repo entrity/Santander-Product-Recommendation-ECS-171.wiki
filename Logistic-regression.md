@@ -12,6 +12,12 @@ e-Chap 7:31
 
 e-Chap 7:35
 
+### Newton's method
+
+Use `grad` and `hessian` from `pracma` library in R:
+
+http://stackoverflow.com/a/28190060/507721
+
 ## Regularization
 
 ### PCA
