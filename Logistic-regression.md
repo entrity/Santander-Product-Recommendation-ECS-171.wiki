@@ -7,6 +7,8 @@
   1. `D = d[-blanks.ind_empleado,]`
 1. `etl/categories_to_binaries.r`
 1. `etl/infer_renta.r`
+1. `etl/make_ordered_pairs.r`
+1. `logistic_regressor.r`
 
 ## Gradient Descent
 
