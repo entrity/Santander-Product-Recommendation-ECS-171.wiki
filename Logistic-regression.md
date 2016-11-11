@@ -12,7 +12,7 @@
   1. `etl/categories_to_binaries.r` => `D_no_cats.rda`
 1. Infer missing "renta" values: `etl/infer_renta.r`
 1. Transform pairs of rows into "ordered pair" data samples: `etl/make_ordered_pairs.r`
-1. `logistic_regressor.r`
+1. Perform vanilla logistic regressions: `logistic_regressor.r`
 
 ## Gradient Descent
 
