@@ -10,6 +10,8 @@
   1. `save(D, 'D_minus_rows.rda')` => `D_minus_rows.rda`
 1. Transform categorical features into sets of binary features
   1. `etl/categories_to_binaries.r` => `D_no_cats.rda`
+  1. Fix NA values (erronously preserved in `D_no_cats.rda`). Also replace 217 `NA`s in columns `ind_nomina_ult1` and `ind_nom_pens_ult1` with zeroes.
+    1. => `D_fix_nas.rda`
 1. Infer missing "renta" values: `etl/infer_renta.r`
 1. Transform pairs of rows into "ordered pair" data samples: `etl/make_ordered_pairs.r`
 1. Perform vanilla logistic regressions: `logistic_regressor.r`
