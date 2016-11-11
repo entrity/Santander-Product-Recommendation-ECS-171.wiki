@@ -1,13 +1,17 @@
 ## Process
 
-1. `splitting/step1.r`
-1. `splitting/step2.r`
-1. Remove blanks
+1. Split data into testing and training sets
+  1. Split customer ids into two sets:
+    1. `splitting/step1.r` => `Step1.RData`
+    1. `splitting/step2.r` => `Step2.RData`
+1. Remove 27734 rows with 9 blanks
   1. `etl/inspect_blanks.r`
   1. `D = d[-blanks.ind_empleado,]`
-1. `etl/categories_to_binaries.r`
-1. `etl/infer_renta.r`
-1. `etl/make_ordered_pairs.r`
+  1. `save(D, 'D_minus_rows.rda')` => `D_minus_rows.rda`
+1. Transform categorical features into sets of binary features
+  1. `etl/categories_to_binaries.r` => `D_no_cats.rda`
+1. Infer missing "renta" values: `etl/infer_renta.r`
+1. Transform pairs of rows into "ordered pair" data samples: `etl/make_ordered_pairs.r`
 1. `logistic_regressor.r`
 
 ## Gradient Descent
